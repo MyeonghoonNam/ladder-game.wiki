@@ -1,3 +1,16 @@
-A ladder game is interactive CLI Application based on nodejs.
+## Web version
 
-![image](https://github.com/user-attachments/assets/1d4a2dfb-d470-4d3e-9a06-9019b95175d2)
+[![Vercel Deploy](https://deploy-badge.vercel.app/vercel/laddergame)](https://laddergame.vercel.app/)
+
+A ladder game is PC/MO Web Appication
+
+![Image](https://github.com/user-attachments/assets/c5dc4cd1-3da6-4e61-b550-21c825988a44)
+
+## CLI version
+
+[![npm version](https://img.shields.io/npm/v/ladder-game)](https://www.npmjs.com/package/ladder-game) ![npm download](https://img.shields.io/npm/d18m/ladder-game)
+
+A ladder game is interactive CLI Application based on nodejs
+
+![image](https://github.com/user-attachments/assets/ac4e0faf-8226-4f7a-afaa-f904e6979f61)
+
