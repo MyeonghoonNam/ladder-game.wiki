@@ -8,3 +8,4 @@
 - [[package.json 파헤치기|package.json 파헤치기]]
 - [[npm 패키지 배포하기|npm 패키지 배포하기]]
 - [[자바스크립트의 암묵적 전역]]
+- [[custom project를 Vercel에 배포하는 과정에서 새롭게 배운점]]
